@@ -1,0 +1,21 @@
+{
+  "status": 200,
+  "data": {
+    "contact": {
+      "primaryContactId": 1,
+      "emails": [
+        "lorraine@hillvalley.edu",
+        "mcfly@hillvalley.edu",
+        "george@hillvalley.edu"
+      ],
+      "phoneNumbers": [
+        "123456",
+        "789123"
+      ],
+      "secondaryContactIds": [
+        2,
+        3
+      ]
+    }
+  }
+}
